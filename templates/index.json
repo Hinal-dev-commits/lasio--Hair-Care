@@ -274,6 +274,80 @@
         "bg_color": "#ffffff",
         "bg_gradient": ""
       }
+    },
+    "nw_webinar_wndJh3": {
+      "type": "nw-webinar",
+      "blocks": {
+        "card_peAA6J": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/image_1258.png",
+            "title": "Formula guidance&nbsp;",
+            "title_color": "#64000C",
+            "text": "<p>Benefits and best-usage practices for each Lasio Keratin formula.</p>",
+            "text_color": "#9F515B"
+          }
+        },
+        "card_3GNwyW": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/serum.png",
+            "title": "Live application demos&nbsp;",
+            "title_color": "#64000C",
+            "text": "<p>Watch Keratin & Follicle Filler technique in real time, not just read about it.</p>",
+            "text_color": "#9F515B"
+          }
+        },
+        "card_8rQ4eG": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/image_1295_Vectorized.png",
+            "title": "Full Hypersilk line overview&nbsp;",
+            "title_color": "#64000C",
+            "text": "<p>Know exactly what to retail alongside every service.</p>",
+            "text_color": "#9F515B"
+          }
+        },
+        "card_qgjnRr": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/image_1293.png",
+            "title": "Open Q&A",
+            "title_color": "#64000C",
+            "text": "<p>Your specific questions answered live, not queued in a support inbox.</p>",
+            "text_color": "#9F515B"
+          }
+        }
+      },
+      "block_order": [
+        "card_peAA6J",
+        "card_3GNwyW",
+        "card_8rQ4eG",
+        "card_qgjnRr"
+      ],
+      "name": "NW Webinar",
+      "settings": {
+        "alignment": "center",
+        "badge": "&nbsp;Step 3: Join a Free Webinar&nbsp;",
+        "badge_color": "#64000C",
+        "heading": "&nbsp;free 30 minute live <em>webinars</em>&nbsp;",
+        "heading_color": "#64000C",
+        "description": "&nbsp;The on-demand course teaches product knowledge, formula selection, and application. The live webinar is where you ask about your specific client, climate, or technique, in real time, from a Lasio educator.&nbsp;",
+        "description_color": "#9F515B",
+        "cards_heading": "&nbsp;Every session includes&nbsp;",
+        "cards_heading_color": "#64000C",
+        "show_button": true,
+        "button_label": "&nbsp;Explore Free Education&nbsp;",
+        "button_link": "",
+        "button_style": "dark",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48,
+        "bg_type": "color",
+        "bg_color": "#FFF9F9",
+        "bg_gradient": ""
+      }
     }
   },
   "order": [
@@ -281,6 +355,7 @@
     "nw_hero_qQcxHn",
     "nw_marquee_dTfqhK",
     "nw_get_certified_JQN4wW",
-    "nw_resources_fKaeVc"
+    "nw_resources_fKaeVc",
+    "nw_webinar_wndJh3"
   ]
 }
